@@ -1,0 +1,8 @@
+{
+  "name": "FitZeePal",
+  "description": "FitZeePal: An AI-powered application to calculate calorie and nutritional information of food items by capturing them with a camera, similar to MyFitnessPal.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
